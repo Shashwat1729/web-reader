@@ -1,5 +1,7 @@
 # web-reader
 
+[![tests](https://github.com/Shashwat1729/web-reader/actions/workflows/tests.yml/badge.svg)](https://github.com/Shashwat1729/web-reader/actions/workflows/tests.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **A Claude Code skill that reads any URL as clean Markdown, and tells you honestly when it could not.**
 
 Paste a link. Claude fetches the real content (article text, author, date, links, comments), then answers your actual question about it. It tries the cheap, reliable routes first (site APIs, plain HTTP, embedded page data, PDFs, OCR), escalates to **your own logged-in Chrome** when the page needs it, and reports `OK`, `PARTIAL` or `FAILED` with the reason. It never invents text for a page it could not read, and it never defeats paywalls, logins or bot protection.
