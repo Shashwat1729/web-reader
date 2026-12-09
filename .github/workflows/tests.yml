@@ -2,7 +2,7 @@ name: tests
 on: [push, pull_request]
 jobs:
   offline:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     strategy:
       matrix:
         python: ["3.9", "3.12"]
@@ -28,6 +28,6 @@ jobs:
           node-version: 20
       - name: Run the Chrome-tier extractor against every fixture in jsdom
         run: |
-          mkdir -p tests/.jsenv && cd tests/.jsenv && npm init -y >/dev/null && npm i jsdom --silent --no-audit --no-fund && cd ../..
+          mkdir -p tests/.jsenv && npm i --prefix tests/.jsenv jsdom --silent --no-audit --no-fund
           node tests/js_parity.js
           node tests/js_parity.js extract_dom.min.js
