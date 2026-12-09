@@ -1,0 +1,33 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Offline fixtures and unit tests (no network needed)
+        run: |
+          python3 tests/run_tests.py
+          python3 tests/unit_handlers.py
+          python3 tests/unit_login_cases.py
+          python3 tests/unit_sources.py
+          python3 tests/unit_retry.py
+          python3 tests/test_gate_patterns.py
+  browser-extractor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run the Chrome-tier extractor against every fixture in jsdom
+        run: |
+          mkdir -p tests/.jsenv && cd tests/.jsenv && npm init -y >/dev/null && npm i jsdom --silent --no-audit --no-fund && cd ../..
+          node tests/js_parity.js
+          node tests/js_parity.js extract_dom.min.js

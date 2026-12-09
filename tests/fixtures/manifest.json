@@ -1,0 +1,512 @@
+{
+ "article_clean": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 150,
+   "contains": [
+    "Paragraph 1:",
+    "Paragraph 6:"
+   ],
+   "excludes": [
+    "Sidebar link one",
+    "Copyright 2026"
+   ],
+   "author": "Jane Doe",
+   "date": "2026-01-02"
+  }
+ },
+ "overlay_content_in_dom": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 150,
+   "contains": [
+    "Paragraph 1:",
+    "Paragraph 6:"
+   ],
+   "excludes": [
+    "We use cookies",
+    "Join now to see"
+   ]
+  }
+ },
+ "js_shell": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "failed"
+   ],
+   "max_words": 20
+  }
+ },
+ "hard_paywall": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "excludes": [
+    "Paragraph 6:"
+   ]
+  }
+ },
+ "jsonld_only": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 150,
+   "contains": [
+    "Paragraph 3:"
+   ],
+   "author": "Sam Writer",
+   "date": "2026-03-04"
+  }
+ },
+ "http_403": {
+  "status": 403,
+  "expect": {
+   "verdict": [
+    "failed"
+   ],
+   "max_words": 40
+  }
+ },
+ "cloudflare_challenge": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "failed",
+    "partial"
+   ],
+   "max_words": 60
+  }
+ },
+ "login_only": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "failed",
+    "partial"
+   ],
+   "max_words": 40
+  }
+ },
+ "not_found": {
+  "status": 404,
+  "expect": {
+   "verdict": [
+    "failed"
+   ],
+   "max_words": 40
+  }
+ },
+ "social_post_meta": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "contains": [
+    "we shipped version 2"
+   ],
+   "min_words": 10
+  }
+ },
+ "comments_section": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 150,
+   "comments_contain": [
+    "Great write up",
+    "I disagree"
+   ]
+  }
+ },
+ "docs_markdown": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "contains": [
+    "# API Reference",
+    "## Install",
+    "```",
+    "pip install thing",
+    "- first item",
+    "1. step one",
+    "| Name | Type |",
+    "| id | int |",
+    "> Quoted wisdom",
+    "](http://127.0.0.1"
+   ],
+   "min_words": 40
+  }
+ },
+ "latin1_entities": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "contains": [
+    "Café & Crème",
+    "£5",
+    "naïve",
+    "☃"
+   ],
+   "min_words": 100
+  }
+ },
+ "unlabeled_div_layout": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 100,
+   "contains": [
+    "Paragraph 4:"
+   ],
+   "excludes": [
+    "Related story title one",
+    "Buy stuff now"
+   ]
+  }
+ },
+ "overlay_wrapper": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 100,
+   "contains": [
+    "Sentence 29"
+   ],
+   "excludes": [
+    "Sign in"
+   ]
+  }
+ },
+ "aria_hidden_content": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 100,
+   "contains": [
+    "Sentence 29"
+   ],
+   "excludes": [
+    "Sign in to continue"
+   ]
+  }
+ },
+ "nav_only_shell": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "contains": [
+    "reliable systems"
+   ],
+   "excludes": [
+    "Footer link 7"
+   ]
+  }
+ },
+ "section_titled_response": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 400,
+   "contains": [
+    "Response paragraph 13",
+    "Status paragraph 9"
+   ],
+   "excludes": [
+    "Related thing 3"
+   ]
+  }
+ },
+ "paper_discussion_section": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 300,
+   "contains": [
+    "Discussion paragraph 9",
+    "Conclusion paragraph 4"
+   ]
+  }
+ },
+ "real_comments_split": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 200,
+   "contains": [
+    "Post paragraph 13"
+   ],
+   "excludes": [
+    "I agree with the post number 1"
+   ],
+   "comments_contain": [
+    "I agree with the post number 1"
+   ]
+  }
+ },
+ "wordcount_mismatch": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "reasons_contain": [
+    "wordCount"
+   ]
+  }
+ },
+ "declared_paywall": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "reasons_contain": [
+    "paywalled"
+   ]
+  }
+ },
+ "declared_paywall_full_in_dom": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 500,
+   "contains": [
+    "Full paragraph 39"
+   ]
+  }
+ },
+ "ends_read_more": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "reasons_contain": [
+    "continuation marker"
+   ]
+  }
+ },
+ "reading_time_mismatch": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "reasons_contain": [
+    "min read"
+   ]
+  }
+ },
+ "paged_1": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 250,
+   "contains": [
+    "PageOne paragraph 7",
+    "PageTwo paragraph 7",
+    "PageThree paragraph 7"
+   ]
+  }
+ },
+ "paged_2": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ]
+  }
+ },
+ "paged_3": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ]
+  }
+ },
+ "next_post_not_followed": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 150,
+   "excludes": [
+    "PageThree paragraph"
+   ]
+  }
+ },
+ "collapsed_see_more": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "reasons_contain": [
+    "collapsed"
+   ]
+  }
+ },
+ "gate_prompt_fr": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "reasons_contain": [
+    "gate prompt"
+   ]
+  }
+ },
+ "gate_prompt_de": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "reasons_contain": [
+    "gate prompt"
+   ]
+  }
+ },
+ "gate_prompt_en": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "reasons_contain": [
+    "gate prompt"
+   ]
+  }
+ },
+ "gate_prompt_es": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "reasons_contain": [
+    "gate prompt"
+   ]
+  }
+ },
+ "article_about_subscribing": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 250
+  }
+ },
+ "nextdata_shell": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 300,
+   "contains": [
+    "Hydrated paragraph 29"
+   ]
+  }
+ },
+ "amp_alternate": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 300,
+   "contains": [
+    "Full paragraph 19"
+   ]
+  }
+ },
+ "amp_full": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ]
+  }
+ },
+ "li_short_complete": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "contains": [
+    "group effort"
+   ]
+  }
+ },
+ "li_short_cut": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ]
+  }
+ },
+ "li_see_more": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "partial"
+   ]
+  }
+ },
+ "li_signin_form": {
+  "status": 200,
+  "expect": {
+   "verdict": [
+    "failed"
+   ]
+  }
+ }
+}

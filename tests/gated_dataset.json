@@ -1,0 +1,116 @@
+{
+ "visible": [
+  {
+   "id": "newyorker-v",
+   "site": "newyorker",
+   "url": "https://www.newyorker.com/news/the-lede/washington-readies-for-senator-aoc"
+  },
+  {
+   "id": "wired-v",
+   "site": "wired",
+   "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/"
+  },
+  {
+   "id": "atlantic-v",
+   "site": "atlantic",
+   "url": "https://www.theatlantic.com/international/2026/12/eisenkot-israel-government/689716/?utm_source=feed"
+  },
+  {
+   "id": "businessinsider-v",
+   "site": "businessinsider",
+   "url": "https://www.businessinsider.com/anthropic-cryptography-ban-mathematicians-react-2026-12"
+  },
+  {
+   "id": "foreignaffairs-v",
+   "site": "foreignaffairs",
+   "url": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk"
+  },
+  {
+   "id": "lemonde-v",
+   "site": "lemonde",
+   "url": "https://www.lemonde.fr/international/article/2026/12/09/dans-les-coulisses-de-l-opera-de-kiev-le-2-decembre-a-15-h-52-au-moment-de-l-attaque-d-un-drone-russe_6819816_3210.html"
+  },
+  {
+   "id": "spiegel-v",
+   "site": "spiegel",
+   "url": "https://www.spiegel.de/ausland/nancy-pelosi-letzte-rede-der-trump-gegnerin-vor-dem-repraesentantenhaus-a-fa91209e-a34c-449d-bc4d-990afb17743e"
+  },
+  {
+   "id": "statnews-v",
+   "site": "statnews",
+   "url": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/?utm_campaign=rss"
+  },
+  {
+   "id": "hindu-v",
+   "site": "hindu",
+   "url": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece"
+  },
+  {
+   "id": "toi-v",
+   "site": "toi",
+   "url": "https://timesofindia.indiatimes.com/india/lawrence-bishnois-father-left-police-force-to-raise-them-right-then-watched-both-sons-turn-gangsters/articleshow/136578392.cms"
+  },
+  {
+   "id": "scientificamerican-v",
+   "site": "scientificamerican",
+   "url": "https://www.scientificamerican.com/article/sausage-dogs-and-other-breeds-have-a-far-more-ancient-lineage-than-we-thought/"
+  }
+ ],
+ "hidden": [
+  {
+   "id": "newyorker-h",
+   "site": "newyorker",
+   "url": "https://www.newyorker.com/books/what-were-reading/twenty-nine-favorites-from-a-year-of-reading"
+  },
+  {
+   "id": "wired-h",
+   "site": "wired",
+   "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/"
+  },
+  {
+   "id": "atlantic-h",
+   "site": "atlantic",
+   "url": "https://www.theatlantic.com/photography/2026/12/day-9-2026-space-telescope-advent-calendar-spirals-halo/689632/?utm_source=feed"
+  },
+  {
+   "id": "businessinsider-h",
+   "site": "businessinsider",
+   "url": "https://www.businessinsider.com/best-things-to-do-st-augustine-florida-not-worth-it-2026-12"
+  },
+  {
+   "id": "foreignaffairs-h",
+   "site": "foreignaffairs",
+   "url": "https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl"
+  },
+  {
+   "id": "lemonde-h",
+   "site": "lemonde",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-sous-pression-emmanuel-macron-ouvre-la-porte-a-un-changement-des-dates-controversees-du-scrutin_6819826_823448.html"
+  },
+  {
+   "id": "spiegel-h",
+   "site": "spiegel",
+   "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-angela-merkel-schliesst-cdu-stimmen-fuer-ulrich-siegmund-nicht-aus-a-8f6301ae-0456-4ade-9c37-ebe0456355c8"
+  },
+  {
+   "id": "statnews-h",
+   "site": "statnews",
+   "url": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss"
+  },
+  {
+   "id": "hindu-h",
+   "site": "hindu",
+   "url": "https://www.thehindu.com/news/national/kerala/cm-to-open-human-rights-day-celebrationson-thursday/article71797131.ece"
+  },
+  {
+   "id": "toi-h",
+   "site": "toi",
+   "url": "https://timesofindia.indiatimes.com/world/pakistan/who-trained-these-mujahids-pakistan-senator-accuses-military-of-terrorism/articleshow/136601306.cms"
+  },
+  {
+   "id": "scientificamerican-h",
+   "site": "scientificamerican",
+   "url": "https://www.scientificamerican.com/article/2-6-million-years-ago-ancient-humans-feasted-on-elephants/"
+  }
+ ]
+}

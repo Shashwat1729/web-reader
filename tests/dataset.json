@@ -1,0 +1,846 @@
+[
+ {
+  "id": "li-satya-surface",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/posts/satyanadella_advancing-the-new-era-of-work-with-copilot-activity-7176623703521202176-Tji6",
+  "note": "public post, overlay on top, text in DOM",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 40,
+   "contains": [
+    "Surface"
+   ]
+  }
+ },
+ {
+  "id": "li-satya-mattergen",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/posts/satyanadella_with-our-new-mattergen-model-were-applying-activity-7138613458027126784-cXU6",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 40,
+   "contains": [
+    "MatterGen"
+   ]
+  }
+ },
+ {
+  "id": "li-ishtiaq-hiring",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/posts/ishtiaqmarwat_beginners-guide-to-getting-hired-on-linkedin-activity-7093864491183935488-0uLg",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 30,
+   "contains": [
+    "61,000,000"
+   ]
+  }
+ },
+ {
+  "id": "li-satya-copilot-chat",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/posts/satyanadella_announcing-microsoft-365-copilot-chat-making-activity-7285295635040215041-y_aq",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 20,
+   "contains": [
+    "Copilot"
+   ]
+  }
+ },
+ {
+  "id": "li-profile",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/in/satyanadella",
+  "note": "profile pages are walled for anonymous visitors; must not claim full success",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  },
+  "browser": "login-required"
+ },
+ {
+  "id": "li-bad-post",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/posts/nobody_does-not-exist-activity-7000000000000000000-abcd",
+  "note": "nonexistent: must fail honestly",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "medium-karpathy-sw2",
+  "category": "medium",
+  "url": "https://karpathy.medium.com/software-2-0-a64152b37c35",
+  "note": "public story",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial",
+    "failed"
+   ],
+   "min_words": 300,
+   "contains": [
+    "neural"
+   ]
+  },
+  "browser": "ok"
+ },
+ {
+  "id": "medium-engineering-playbook",
+  "category": "medium",
+  "url": "https://medium.com/engineering-playbook/we-hired-the-engineer-who-finished-our-interview-in-12-minutes-he-couldnt-explain-his-own-code-2a52dfd5273b",
+  "note": "member-only: expect preview only",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  },
+  "browser": "ok"
+ },
+ {
+  "id": "medium-profile",
+  "category": "medium",
+  "url": "https://medium.com/@karpathy",
+  "note": "403 to plain HTTP -> browser",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  },
+  "browser": "ok"
+ },
+ {
+  "id": "x-jack-20",
+  "category": "x",
+  "url": "https://x.com/jack/status/20",
+  "note": "first tweet",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 3,
+   "contains": [
+    "twttr"
+   ]
+  }
+ },
+ {
+  "id": "x-twitter-url",
+  "category": "x",
+  "url": "https://twitter.com/jack/status/20",
+  "note": "legacy domain",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 3,
+   "contains": [
+    "twttr"
+   ]
+  }
+ },
+ {
+  "id": "x-profile",
+  "category": "x",
+  "url": "https://x.com/jack",
+  "note": "profile = JS shell, login-gated",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "hn-dropbox",
+  "category": "forum",
+  "url": "https://news.ycombinator.com/item?id=8863",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 200,
+   "contains": [
+    "Dropbox"
+   ]
+  }
+ },
+ {
+  "id": "reddit-sub",
+  "category": "forum",
+  "url": "https://www.reddit.com/r/programming/",
+  "note": "listing page",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "bbc-tech",
+  "category": "news",
+  "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 150,
+   "contains": []
+  }
+ },
+ {
+  "id": "guardian-1",
+  "category": "news",
+  "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 150,
+   "contains": []
+  }
+ },
+ {
+  "id": "nyt-1",
+  "category": "news",
+  "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+  "note": "bot-walled/paywalled",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  },
+  "browser": "login-required"
+ },
+ {
+  "id": "wapo-1",
+  "category": "news",
+  "url": "https://www.washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code/",
+  "note": "paywall",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "economist-1",
+  "category": "news",
+  "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+  "note": "paywall",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "wsj-1",
+  "category": "news",
+  "url": "https://www.wsj.com/articles/deepseek-ai-china-tech-stocks-explained-ee6cc80e",
+  "note": "hard paywall",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "ft-1",
+  "category": "news",
+  "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c",
+  "note": "hard paywall",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "bloomberg-1",
+  "category": "news",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-09/allspring-bessemer-trust-on-ai-in-finance-video",
+  "note": "bot wall",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "techcrunch-1",
+  "category": "news",
+  "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 150,
+   "contains": []
+  }
+ },
+ {
+  "id": "verge-1",
+  "category": "news",
+  "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 100,
+   "contains": []
+  }
+ },
+ {
+  "id": "cnn-old",
+  "category": "news",
+  "url": "http://www.cnn.com/2016/11/18/tech/how-to-spot-fake-misleading-news-trnd/index.html",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "pg-greatwork",
+  "category": "blog",
+  "url": "https://paulgraham.com/greatwork.html",
+  "note": "very long essay",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 10000,
+   "contains": [
+    "great work"
+   ]
+  }
+ },
+ {
+  "id": "acx-substack",
+  "category": "blog",
+  "url": "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 300,
+   "contains": []
+  }
+ },
+ {
+  "id": "danluu",
+  "category": "blog",
+  "url": "https://danluu.com/p95-skill/",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 300,
+   "contains": []
+  }
+ },
+ {
+  "id": "simonw",
+  "category": "blog",
+  "url": "https://simonwillison.net/2023/Aug/3/weird-world-of-llms/",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 300,
+   "contains": []
+  }
+ },
+ {
+  "id": "blog-example",
+  "category": "blog",
+  "url": "https://example.com",
+  "note": "tiny page",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 15,
+   "contains": [
+    "Example Domain"
+   ]
+  }
+ },
+ {
+  "id": "py-json",
+  "category": "docs",
+  "url": "https://docs.python.org/3/library/json.html",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 2000,
+   "contains": [
+    "json.dumps"
+   ]
+  }
+ },
+ {
+  "id": "mdn-fetch",
+  "category": "docs",
+  "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 300,
+   "contains": []
+  }
+ },
+ {
+  "id": "react-learn",
+  "category": "docs",
+  "url": "https://react.dev/learn",
+  "note": "SPA-ish SSR",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 300,
+   "contains": []
+  }
+ },
+ {
+  "id": "wikipedia",
+  "category": "docs",
+  "url": "https://en.wikipedia.org/wiki/Web_scraping",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 2000,
+   "contains": [
+    "scraping"
+   ],
+   "excludes": []
+  }
+ },
+ {
+  "id": "arxiv-abs",
+  "category": "docs",
+  "url": "https://arxiv.org/abs/1706.03762",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 100,
+   "contains": [
+    "Attention"
+   ]
+  }
+ },
+ {
+  "id": "github-repo",
+  "category": "docs",
+  "url": "https://github.com/psf/requests",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 100,
+   "contains": [
+    "requests"
+   ]
+  }
+ },
+ {
+  "id": "stackoverflow",
+  "category": "docs",
+  "url": "https://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial",
+    "failed"
+   ],
+   "min_words": 300,
+   "contains": []
+  },
+  "browser": "ok"
+ },
+ {
+  "id": "instagram",
+  "category": "walled",
+  "url": "https://www.instagram.com/instagram/",
+  "note": "login wall",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "facebook",
+  "category": "walled",
+  "url": "https://www.facebook.com/zuck",
+  "note": "login wall",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "quora",
+  "category": "walled",
+  "url": "https://www.quora.com/What-is-the-meaning-of-life",
+  "note": "bot/login wall",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "youtube",
+  "category": "walled",
+  "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "note": "JS-rendered; meta description",
+  "expect": {
+   "verdict": [
+    "partial"
+   ],
+   "min_words": 0,
+   "contains": [
+    "Never Gonna Give You Up"
+   ]
+  }
+ },
+ {
+  "id": "pdf",
+  "category": "edge",
+  "url": "https://arxiv.org/pdf/1706.03762",
+  "note": "PDF text via pdftotext/pypdf",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 1000
+  }
+ },
+ {
+  "id": "dns-fail",
+  "category": "edge",
+  "url": "https://this-domain-does-not-exist-webreader.invalid/",
+  "note": "",
+  "expect": {
+   "verdict": [
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "json-api",
+  "category": "edge",
+  "url": "https://api.github.com/repos/psf/requests",
+  "note": "raw JSON API (GitHub's unauthenticated quota may be used up: then failed + rate-limited)",
+  "expect": {
+   "verdict": [
+    "ok",
+    "failed"
+   ]
+  }
+ },
+ {
+  "id": "li-feed-update-urn",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7138613458027126784/",
+  "note": "URL shape from app 'copy link'",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 40,
+   "contains": [
+    "MatterGen"
+   ]
+  }
+ },
+ {
+  "id": "li-share-utm",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/posts/satyanadella_with-our-new-mattergen-model-were-applying-activity-7138613458027126784-cXU6?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAAA",
+  "note": "share link with tracking params",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 40,
+   "contains": [
+    "MatterGen"
+   ]
+  }
+ },
+ {
+  "id": "li-pulse-article",
+  "category": "linkedin",
+  "url": "https://www.linkedin.com/pulse/how-10x-reach-your-linkedin-articles-posts-after-july-maxime-pico",
+  "note": "long-form LinkedIn article",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 500,
+   "contains": [
+    "reach"
+   ]
+  }
+ },
+ {
+  "id": "reddit-thread-iama",
+  "category": "forum",
+  "url": "https://www.reddit.com/r/IAmA/comments/z1c9z/i_am_barack_obama_president_of_the_united_states/",
+  "note": "anonymous reddit is blocked: must fail honestly (handler is unit-tested with mocks)",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial",
+    "failed"
+   ],
+   "min_words": 0,
+   "contains": []
+  }
+ },
+ {
+  "id": "pdf-arxiv",
+  "category": "pdf",
+  "url": "https://arxiv.org/pdf/1706.03762",
+  "note": "arXiv PDF",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 4000,
+   "contains": [
+    "attention"
+   ]
+  }
+ },
+ {
+  "id": "pdf-html-abs",
+  "category": "pdf",
+  "url": "https://arxiv.org/abs/1706.03762",
+  "note": "arXiv abstract page",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 100
+  }
+ },
+ {
+  "id": "yt-video",
+  "category": "video",
+  "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+  "note": "YouTube: title/description; transcript not publicly fetchable",
+  "expect": {
+   "verdict": [
+    "ok",
+    "partial"
+   ],
+   "min_words": 5
+  }
+ },
+ {
+  "id": "gh-repo",
+  "category": "code",
+  "url": "https://github.com/psf/requests",
+  "note": "repo README",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 200,
+   "contains": [
+    "Requests"
+   ]
+  }
+ },
+ {
+  "id": "gh-issue",
+  "category": "code",
+  "url": "https://github.com/psf/requests/issues/6000",
+  "note": "issue + comments",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 60
+  }
+ },
+ {
+  "id": "gh-blob",
+  "category": "code",
+  "url": "https://github.com/psf/requests/blob/main/README.md",
+  "note": "file",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 100
+  }
+ },
+ {
+  "id": "so-question",
+  "category": "qa",
+  "url": "https://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python",
+  "note": "Cloudflare 403 on HTML; API",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 2000,
+   "contains": [
+    "yield"
+   ]
+  }
+ },
+ {
+  "id": "bsky-post",
+  "category": "social",
+  "url": "https://bsky.app/profile/bsky.app/post/3l6oveex3ii2l",
+  "note": "Bluesky post",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 10
+  }
+ },
+ {
+  "id": "img",
+  "category": "media",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg",
+  "note": "photo with little text: OCR partial, never claims the picture was read",
+  "expect": {
+   "verdict": [
+    "partial",
+    "failed"
+   ]
+  }
+ },
+ {
+  "id": "json-api",
+  "category": "api",
+  "url": "https://api.github.com/repos/psf/requests",
+  "note": "raw JSON API (GitHub's unauthenticated quota may be used up: then failed + rate-limited)",
+  "expect": {
+   "verdict": [
+    "ok",
+    "failed"
+   ]
+  }
+ },
+ {
+  "id": "md-raw",
+  "category": "docs",
+  "url": "https://raw.githubusercontent.com/psf/requests/main/README.md",
+  "note": "raw markdown",
+  "expect": {
+   "verdict": [
+    "ok"
+   ],
+   "min_words": 100
+  }
+ }
+]
